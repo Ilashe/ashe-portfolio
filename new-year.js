@@ -1,8 +1,8 @@
 // Happy New Year 2027: fireworks once per browser on the homepage, then a small bar at the bottom.
-// Shows Jan 1 to Jan 8 2027 (visitor's own date), then switches itself off. Safe to delete after that.
+// Shows Dec 31 2026 to Jan 8 2027 (visitor's own date), then switches itself off. Safe to delete after that.
 // Preview any day: add ?ny-preview=1 to the address.
 (function () {
-    var START = '2027-01-01';
+    var START = '2026-12-31';
     var END = '2027-01-08';
     var SHOW = 5.5; // seconds of fireworks
     var FADE = 0.6;
