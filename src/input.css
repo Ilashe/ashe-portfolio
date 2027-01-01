@@ -824,6 +824,7 @@
     .vt-verba { view-transition-name: shot-verba; }
     .vt-koinorix { view-transition-name: shot-koinorix; }
     .vt-cloudspend { view-transition-name: shot-cloudspend; }
+    .vt-corynexa { view-transition-name: shot-corynexa; }
 
     /* ---------- Low-end phones: frosted glass is expensive to scroll ---------- */
     @media (max-width: 767px) {
