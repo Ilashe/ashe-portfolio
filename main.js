@@ -246,7 +246,6 @@ function setupPalette() {
         { label: 'Sealed', hint: 'Project', href: '/projects/sealed/' },
         { label: 'Verba', hint: 'Project', href: '/projects/verba/' },
         { label: 'CloudSpend IQ', hint: 'Project', href: '/projects/cloudspend-iq/' },
-        { label: 'CORYNEXA', hint: 'Project', href: '/projects/corynexa/' },
         { label: 'Message me on LinkedIn', hint: 'Contact', href: LINKEDIN, external: true },
         { label: 'GitHub', hint: 'Profile', href: 'https://github.com/ashe-sule', external: true }
     ];

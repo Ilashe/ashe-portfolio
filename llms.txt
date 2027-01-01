@@ -14,6 +14,5 @@ Projects: KOINORIX, a CRM and help desk SaaS for small businesses (leads, drag-a
 Projects: Sealed by NexuCentri, an electronic signature SaaS (signed, sealed and verifiable: PDF digital signatures, trusted timestamps, 11 signer languages, templates, bulk send, API): https://ashesule.com/projects/sealed/
 Projects: Verba by NexuCentri, private AI meeting notes (transcript, summary, decisions, action items and cited answers, all on the user's own computer with Whisper and a local AI model): https://ashesule.com/projects/verba/
 Projects: CloudSpend IQ, a multi-cloud FinOps app for AWS and Microsoft Azure (billing import, cost explorer, budgets, anomaly detection, backtested forecasting, cost allocation, verified savings and reports): https://ashesule.com/projects/cloudspend-iq/
-Projects: CORYNEXA by NexuCentri, an ERP for manufacturers and distributors, in development (the accounting core is built: general ledger with balanced, unchangeable entries, fiscal periods, roles and an audit log; sales, purchasing, inventory and manufacturing are planned): https://ashesule.com/projects/corynexa/
 
 Website: https://ashesule.com/
