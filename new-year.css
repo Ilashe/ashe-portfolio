@@ -1,0 +1,14 @@
+/* Happy New Year 2027 (see new-year.js). Safe to delete after Jan 8 2027. */
+.ny-stage{position:fixed;inset:0;z-index:2147483000;overflow:hidden;cursor:pointer;background:linear-gradient(#060a14,#0b1120 55%,#1d2b4f 130%);color:#fff;text-align:center}
+.ny-canvas{position:absolute;inset:0;width:100%;height:100%}
+.ny-mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4vh;padding:0 16px;opacity:0}
+.ny-hny,.ny-year,.ny-sub,.ny-bar,.ny-skip{font-family:"Space Grotesk",system-ui,sans-serif}
+.ny-hny{font-weight:700;font-size:min(9vw,11vh);line-height:1.05}
+.ny-year{font-weight:700;font-size:min(36vw,46vh);line-height:.95;letter-spacing:-.04em;color:#d4af37}
+.ny-sub{font-weight:500;font-size:min(5vw,3.8vh)}
+.ny-skip{position:absolute;right:20px;top:16px;min-height:44px;padding:9px 18px;border:0;border-radius:8px;background:rgba(255,255,255,.16);color:#fff;font-size:15px;font-weight:600;cursor:pointer}
+.ny-bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:6px;max-width:calc(100vw - 24px);padding:2px 4px 2px 18px;border:1px solid #d4af37;border-radius:10px;background:#0b1120;color:#fff;font-size:15px;font-weight:600;white-space:nowrap}
+.ny-close{width:44px;height:44px;border:0;border-radius:8px;background:transparent;color:#d4af37;font-size:16px;cursor:pointer}
+.ny-skip:hover,.ny-close:hover{background:rgba(255,255,255,.28)}
+.ny-skip:focus-visible,.ny-close:focus-visible{outline:3px solid #d4af37;outline-offset:-3px}
+@media print{.ny-stage,.ny-bar{display:none}}
